@@ -28,7 +28,7 @@ repositories {
 
 In your `gradle.properties` add this line:
 ```groovy
-fer_version = 5.1.0
+fer_version = 0.1.0
 ```
 Make sure to point to the latest version for the specific Minecraft version.
 
@@ -71,8 +71,6 @@ dependencies {
   In your forge `build.gradle` add the following dependency:
   ```groovy
   dependencies {
-    // Forge deobfuscation strips dependencies, so you need to import Cobweb too. If missing, add the version property and set it to 1.0.0
-    implementation fg.deobf("it.crystalnest:cobweb-forge:$minecraft_version-$cobweb_version")
     implementation fg.deobf("it.crystalnest:fancy-entity-renderer-forge:$minecraft_version-$fer_version")
   }
   ```
