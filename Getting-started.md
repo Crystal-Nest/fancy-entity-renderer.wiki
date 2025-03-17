@@ -60,7 +60,7 @@ dependencies {
   In your neoforge `build.gradle` add the following dependency:
   ```groovy
   dependencies {
-    implementation "it.crystalnest:fancy-entity-renderer:$minecraft_version-$fer_version"
+    implementation "it.crystalnest:fancy-entity-renderer-neoforge:$minecraft_version-$fer_version"
   }
   ```
 </details>
