@@ -28,7 +28,7 @@ repositories {
 
 In your `gradle.properties` add this line:
 ```groovy
-fer_version = 0.1.0
+fer_version = 0.2.0
 ```
 Make sure to point to the latest version for the specific Minecraft version.
 
